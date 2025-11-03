@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8">
+  <title>카카오 템플릿 메시지 보내기</title>
+  <script src="https://developers.kakao.com/sdk/js/kakao.js"></script>
+  <script>
+    // 카카오 SDK 초기화
+    Kakao.init('80f6778e280c3d5788f1fcdb60370bfb');
+    console.log(Kakao.isInitialized()); // true 나오면 초기화 성공
+
+    function sendTemplate() {
+      // 템플릿 메시지 전송
+      Kakao.Link.sendDefault({
+        templateId: 125510
+      });
+    }
+  </script>
+</head>
+<body>
+  <h1>카카오 템플릿 메시지 보내기</h1>
+  <button onclick="sendTemplate()">템플릿 메시지 보내기</button>
+</body>
+</html>
